@@ -1,5 +1,7 @@
 # HEX-FIB-6
 
+![HEX-FIB-6](HEX-FIB-6.jpg)
+
 Open-source fusion concept: six Fibonacci spiral hex arms, DNA helix collar, self-healing Roman Wall. Free for everyone to use.
 
 License: MIT - do whatever you want, just don't pretend you invented it alone.
