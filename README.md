@@ -45,7 +45,22 @@ Damage heals itself, and makes tritium fuel while it does it.
 Collar is the boiler. Green strand = hot lithium, Purple strand = helium. They swap heat as they twist. Hot helium > boils water > steam > turbine > grid. 35% efficient.
 
 ## 9. Safety
+
 Fusion stops if containment fails - no runaway. Small cells mean one cell failing doesn't kill the reactor. Tritium is bred in the wall and recycled.
 
 ## Open Source Rules
+
 No patents. Publish failures too. Credit the hive.
+
+## 10. What Could Go Wrong? - Failure Modes
+
+This is a concept, not a proven reactor. Here is what we expect to break first:
+
+- **One hex cell quenches:** One magnet loses superconductivity. That cell drops out, the other 5 arms keep running. Power drops ~17%, reactor does not stop. Replace cell during maintenance.
+- **Collar leak:** Green strand (hot lithium) leaks. Lithium catches fire in air, so collar is in argon blanket. Leak sensor shuts that strand, purple strand keeps cooling while it drains.
+- **Wall crack too big to self-heal:** Roman Wall heals hairline cracks. A big crack > 5mm won't heal. Plasma touches wall, cools, fusion stops in that cell. Fail-safe, not a meltdown.
+- **Tritium shortage:** Wall breeds tritium, but not enough at startup. Need external tritium supply for first run. If breeding ratio < 1.0, reactor slowly starves. This is the biggest open question.
+- **Plasma disruption:** Plasma wobbles and hits wall. Small cells = small disruption. Energy is spread across 6 arms, not dumped in one giant donut like a tokamak.
+- **Heartbeat loop stalls:** The 1-second collar loop is the pump. If it stalls, heat builds at the collar. Backup passive cooling kicks in, then shutdown.
+
+No runaway. No meltdown. Worst case is it stops and we fix it.
